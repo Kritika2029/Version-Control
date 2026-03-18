@@ -1,3 +1,7 @@
 hello hiii 
  jpt hahahah
+<<<<<<< HEAD
  hlo kriitka
+=======
+ test
+>>>>>>> master
