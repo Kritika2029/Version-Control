@@ -1,7 +1,5 @@
 hello hiii 
  jpt hahahah
-<<<<<<< HEAD
  hlo kriitka
-=======
  test
->>>>>>> master
+this is lab of spm 
